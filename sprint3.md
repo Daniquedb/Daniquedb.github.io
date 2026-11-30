@@ -209,3 +209,12 @@ De volgende stappen voor mijn team:
 - Iets regelen waar Juf Aimee bovenop gezet kan worden.
 
 ## Feedback
+Tijdens de werkgroep heb ik mijn devlog aan andere studenten laten zien. Dit is de feedback die zij voor mij hadden:
+- Op mijn devlog leg ik netjes in stappen uit wat ik deze sprint heb gedaan, wat fout is gegaan en hoe ik dat heb opgelost. Daarbij heb ik goed gebruik gemaakt van foto's.
+- Een medestudent, die ook in mijn projectgroep zit, vertelde mij dat ik goed ben in risicomanagement; ik zoek oplossingen voordat een probleem ontstaat en het mis kan gaan.
+- Ik neem goed initiatief waar nodig, bedenk goede creatieve oplossingen en werk dit goed uit.
+- Het was goed dat ik een tekening had gemaakt om echt te testen of alles past en of het formaat werkt.
+- Ik moet meer om hulp vragen waar nodig.
+- Ik moet het realistischer maken voor mezelf: is wat ik allemaal wil maken wel behaalbaar?
+
+Ik heb veel aan deze feedback gehad. Er zijn ook belangrijke punten die kunnen worden verbeterd. Ik neem deze punten zeker mee in de volgende sprint.
