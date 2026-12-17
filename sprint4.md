@@ -17,11 +17,14 @@ Tijdens de vorige sprint had ik een aantal haakpatronen uitgekozen waar ik deze 
 
 <div class="image-row">
   <img src="schoen1.jpg" width="400">
-  <img src="schoen2.jpg" width="150">
 </div>
 <br>
 
-Bij dit haakpatroon heb ik een 4mm haaknaald gebruikt. Eerst moest de schoenzool gehaakt worden, die heb ik met dezelfde garen gemaakt als die ik voor de wanten zou gebruiken. Na het maken van de schoenzool kan er "omhoog" gehaakt worden door de hele eerste toer alleen in de achterste lussen te haken. Hierdoor vormt er een soort van hoekje in de garen waardoor de toeren dan ineens een andere kant op gaan dan eerst.
+Bij dit haakpatroon heb ik een 4mm haaknaald gebruikt. Eerst moest de schoenzool gehaakt worden, die heb ik met dezelfde garen gemaakt als die ik voor de wanten zou gebruiken. 
+<br>
+<img src="schoen2.jpg" width="150">
+<br>
+Na het maken van de schoenzool kan er "omhoog" gehaakt worden door de hele eerste toer alleen in de achterste lussen te haken. Hierdoor vormt er een soort van hoekje in de garen waardoor de toeren dan ineens een andere kant op gaan dan eerst.
 
 <div class="image-row">
   <img src="schoen3.jpg" width="150">
@@ -34,7 +37,7 @@ Ik had eerst het haakpatroon volledig gevolgd, maar ik vond dat er te veel grote
 
 ### Timelapse
 <div style="text-align: center;">
-  <iframe width="560" height="315" src="https://youtu.be/embed/m8DvgAjNSPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/m8DvgAjNSPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 Mijn handen zijn vaak buiten beeld, want het is vrij lastig om te filmen. Maar ik dacht dat het alsnog wel leuk zou zijn om het hele process te zien.
@@ -45,7 +48,7 @@ Mijn handen zijn vaak buiten beeld, want het is vrij lastig om te filmen. Maar i
 
 ### Timelapse
 <div style="text-align: center;">
-  <iframe width="560" height="315" src="https://youtu.be/embed/YwB3Jyeqo20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/YwB3Jyeqo20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Stap 3: Schoenen haken
