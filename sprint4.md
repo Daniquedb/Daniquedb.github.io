@@ -85,11 +85,21 @@ Voor de behuizing wilde ik eerst weer een nieuwe tekening maken met alle maten. 
 
 Nadat we een beetje hout in de schuur hadden gevonden, hadden we twee stukken aan elkaar vastgeplakt. Dit gaf ons een stuk hout van ongeveer 35 bij 24.
 
-<br>
-<img src="behuizing1.jpg" width="300">
+<div class="image-row">
+  <img src="behuizing1.jpg" width="300">
+  <img src="behuizing2.jpg" width="300">
+</div>
 <br>
 
-Vervolgens heb ik met deze maten 
+Vervolgens heb ik op basis van deze maten een tekening gemaakt. Het is een aantal keren fout gegaan en op deze foto kloppen de maten ook niet helemaal. Maar uiteindelijk is het toch gelukt. De boven- en zijkanten hebben een rand van 7cm en de onderkant een rand van 4cm. De opening voor de tablet heeft en lengte van 13,5 cm en een breedte van 21cm. Vervolgens had ik de dimenties van deze opening op het blok hout getekend.
+
+<div class="image-row">
+  <img src="behuizing3.jpeg" width="300">
+  <img src="behuizing4.jpeg" width="300">
+</div>
+<br>
+
+Vervolgens had ik met behulp van mijn vader het deel van het hout waar de tablet komt gefreesd. Er is een opening gemaakt en daarachter is ook een ruimte gefreesd waar de tablet precies inpast. Dit was best lastig en ik ben ook een aantal keren uitgeschoten. De behuizing moet toch nog geschuurd en geverfd worden dus dat kan allemaal verborgen worden.
 
 ## Stap 4: Wat alvast geregeld is voor FLOOR
 
