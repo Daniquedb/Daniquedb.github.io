@@ -77,7 +77,19 @@ Vervolgens had ik de tweede want gemaakt, die is te zien in de timelapse :)
 
 ## Stap 3: De behuizing
 
-Voor de behuizing wilde ik eerst weer een nieuwe tekening maken
+Voor de behuizing wilde ik eerst weer een nieuwe tekening maken met alle maten. Voor mij was dit erg lastig, ik kon mij namelijk niet zo goed inbeelden welke maten ik precies nodig zou hebben. Daarom had ik mijn vader om hulp gevraagd en hij zei dat het makkelijker is om de maten te bedenken die je wilt als je gewoon het materiaal die je wilt voor je hebt liggen. 
+
+<br>
+<img src="behuizing5.jpg" width="300">
+<br>
+
+Nadat we een beetje hout in de schuur hadden gevonden, hadden we twee stukken aan elkaar vastgeplakt. Dit gaf ons een stuk hout van ongeveer 35 bij 24.
+
+<br>
+<img src="behuizing1.jpg" width="300">
+<br>
+
+Vervolgens heb ik met deze maten 
 
 ## Stap 4: Wat alvast geregeld is voor FLOOR
 
