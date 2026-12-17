@@ -77,7 +77,7 @@ Vervolgens had ik de tweede want gemaakt, die is te zien in de timelapse :)
 
 ## Stap 3: De behuizing
 
-Voor de behuizing wilde ik eerst weer een nieuwe tekening maken met alle maten. Voor mij was dit erg lastig, ik kon mij namelijk niet zo goed inbeelden welke maten ik precies nodig zou hebben. Daarom had ik mijn vader om hulp gevraagd en hij zei dat het makkelijker is om de maten te bedenken die je wilt als je gewoon het materiaal die je wilt voor je hebt liggen. 
+Voor de behuizing wilde ik eerst weer een nieuwe tekening maken met alle maten. Dat kon eerst niet omdat mijn teamgenootje nog bezig was met het werkend krijgen van de camera en ik de maten ervan wel wist, maar niet wist hoe hoog de lens van de camera zit. Gelukkig herinnerde ik mij dat een ander team ook deze camera gebruikt, maar er één per ongeluk stuk had gemaakt. Dus ik had aan één van hen gevraagd of ik de kapotte camera mocht lenen en gelukkig mocht dat. Het maken van de tekening was voor mij erg lastig, ik kon mij namelijk niet zo goed inbeelden welke maten ik precies nodig zou hebben. Daarom had ik mijn vader om hulp gevraagd en hij zei dat het makkelijker is om de maten te bedenken die je wilt als je gewoon het materiaal die je wilt voor je hebt liggen. 
 
 <br>
 <img src="behuizing5.jpg" width="300">
@@ -91,7 +91,7 @@ Nadat we een beetje hout in de schuur hadden gevonden, hadden we twee stukken aa
 </div>
 <br>
 
-Vervolgens heb ik op basis van deze maten een tekening gemaakt. Het is een aantal keren fout gegaan en op deze foto kloppen de maten ook niet helemaal. Maar uiteindelijk is het toch gelukt. De boven- en zijkanten hebben een rand van 7cm en de onderkant een rand van 4cm. De opening voor de tablet heeft en lengte van 13,5 cm en een breedte van 21cm. Vervolgens had ik de dimenties van deze opening op het blok hout getekend.
+Vervolgens heb ik op basis van deze maten een tekening gemaakt. Het is een aantal keren fout gegaan en op deze foto kloppen de maten ook niet helemaal. Maar uiteindelijk is het toch gelukt. De boven- en zijkanten hebben een rand van 7cm en de onderkant een rand van 4cm. De opening voor de tablet heeft en lengte van 13,5 cm en een breedte van 21cm. Deze opening is kleiner dan de tablet zelf, zodat ik de zwarte randen van het scherm te kunnen verbergen. Vervolgens had ik de lijnen van deze opening op het blok hout getekend.
 
 <div class="image-row">
   <img src="behuizing3.jpeg" width="300">
@@ -99,12 +99,24 @@ Vervolgens heb ik op basis van deze maten een tekening gemaakt. Het is een aanta
 </div>
 <br>
 
-Vervolgens had ik met behulp van mijn vader het deel van het hout waar de tablet komt gefreesd. Er is een opening gemaakt en daarachter is ook een ruimte gefreesd waar de tablet precies inpast. Dit was best lastig en ik ben ook een aantal keren uitgeschoten. De behuizing moet toch nog geschuurd en geverfd worden dus dat kan allemaal verborgen worden.
+Vervolgens had ik met behulp van mijn vader het deel van het hout waar de tablet komt gefreesd. Er is een opening gemaakt en daarachter is ook een ruimte gefreesd waar de tablet precies inpast. Dit was best lastig en ik ben ook een aantal keren uitgeschoten. De behuizing moet toch nog geschuurd en geverfd worden dus dat kan allemaal verborgen worden. 
+
+Ook had ik mijn vorige tekeningen besproken met mijn vader, omdat ik niet zeker wist dat wat ik wilde ook echt mogelijk is. Ik had hem gevraagd of het mogelijk is om de armen en benen vast te maken op de manier die ik had getekend. Wat hij mij vertelde kwam erop neer dat het niet mogelijk is, maar hij kwam wel met een oplossing. Ik ga ze nu vastmaken met pluggen. Ik maak gaten in de zijkanten en onderkanten en stop de bovenkanten van de armen en benen daar in. Vervolgens maak ik ze vast door pluggen die iets kleiner zijn dan de gaten, in de gaten te duwen.
 
 ## Stap 4: Wat alvast geregeld is voor FLOOR
+
+- Stoel
+- Snacks
+- Schildersezel
 
 ## Eindresultaat & wat ik heb geleerd
 
 ## Wat moet er nog af voor FLOOR
+
+- Verf
+- Behuizing schuren
+- Armen en benen
+- Opvulling
+- Ruimte maken voor camera en oplaadkabel
 
 ## Feedback
