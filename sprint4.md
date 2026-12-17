@@ -21,9 +21,11 @@ Tijdens de vorige sprint had ik een aantal haakpatronen uitgekozen waar ik deze 
 <br>
 
 Bij dit haakpatroon heb ik een 4mm haaknaald gebruikt. Eerst moest de schoenzool gehaakt worden, die heb ik met dezelfde garen gemaakt als die ik voor de wanten zou gebruiken. 
+
 <br>
 <img src="schoen2.jpg" width="150">
 <br>
+
 Na het maken van de schoenzool kan er "omhoog" gehaakt worden door de hele eerste toer alleen in de achterste lussen te haken. Hierdoor vormt er een soort van hoekje in de garen waardoor de toeren dan ineens een andere kant op gaan dan eerst.
 
 <div class="image-row">
@@ -33,7 +35,9 @@ Na het maken van de schoenzool kan er "omhoog" gehaakt worden door de hele eerst
 </div>
 <br>
 
-Ik had eerst het haakpatroon volledig gevolgd, maar ik vond dat er te veel grote gaten inzaten en dat het er niet zo netjes uitzag. Dit kwam door het minderen, ik had daarom opgezocht hoe ik dat kon doen zonder dat er grote gaten zouden zijn (invisible decrease). Op de linkerfoto is te zien hoe het er eerst uitzag. Op de twee andere foto's is de invisible decrease te zien (en ik vind het er persoonlijk netter uitzien).
+Ik had eerst het haakpatroon volledig gevolgd, maar ik vond dat er te veel grote gaten inzaten en dat het er niet zo netjes uitzag. Dit kwam door het minderen, ik had daarom opgezocht hoe ik dat kon doen zonder dat er grote gaten zouden zijn (invisible decrease). Op de linkerfoto is te zien hoe het er eerst uitzag. Ik had het haakpatroon ook een beetje verkeerd begrepen dus ik had ook fouten gemaakt aan de achterkant. Ik had besloten om opnieuw te beginnen en het dan ook meteen mooier te maken. Op de twee andere foto's is de invisible decrease te zien (en ik vind het er persoonlijk netter uitzien). Vervolgens had ik nog een randje gemaakt aan de bovenkant , deze afgehecht en de bovenkant omgeslagen.
+
+Vervolgens had ik de tweede schoen gemaakt, die is te zien in de timelapse :)
 
 ### Timelapse
 <div style="text-align: center;">
@@ -44,14 +48,36 @@ Mijn handen zijn vaak buiten beeld, want het is vrij lastig om te filmen. Maar i
 
 ## Stap 2: Wanten haken
 
+Ik had voor <a href="https://nedandmimi.com/how-to-crochet-mittens-free-pattern/#written-pattern-child">dit haakpatroon</a> gekozen omdat de kleinste want op het plaatje een duim heeft. Alle haakpatronen hebben voor de kleinste want geen duim en ons design van Juf Aimee heeft dat wel. Toen ik één want al bijna afhad kwam ik erachter dat dit patroon dat ook niet heeft voor de kleinste maat. Ik had het met mijn team besproken en zij vonden het niet erg, waar ik erg blij mee was want ik had er op dat punt al veel tijd in gestoken. 
 
+<div class="image-row">
+  <img src="want1.jpg" width="150">
+  <img src="want2.jpg" width="150">
+  <img src="want3.jpg" width="150">
+</div>
+<br>
+
+Dit haakpatroon begint met de manchet van de handschoen. Deze had ik gemaakt met een 3,5mm haaknaald, hierdoor werd het mooi strak. Eerst moest er een hele toer met halve stokjes gehaakt worden, de volgende toeren ook maar die waren iets anders. Ik moest niet door de normale twee lussen haken maar een derde aan de voorkant. Hierdoor buigt de vorige toer als het ware om en krijgt het werkje een ribbel effect, dit is te zien in de linkerfoto. In de middelste foto waren de twee uiteinden aan elkaar vastgehaakt waardoor het werkje rond werd. Vervolgens moest ik aan de zijkant werken om aan de rest van de handschoen te beginnen. Dit deel had ik gemaakt met een 4,5mm haaknaald.
+
+<div class="image-row">
+  <img src="want4.jpg" width="150">
+  <img src="want5.jpg" width="150">
+</div>
+<br>
+
+Bij dit deel werd er ook niet op de normale manier gehaakt. Niet door de twee lussen heen, maar steeds achter en voor de steken langs. Dit gaf een heel grappig effect. De steken die ik voor dit haakpatroon moest maken heb ik wel al veel vaker gemaakt, maar nooit op deze manier. Het duurde even voordat ik het onder de knie kreeg, maar het was leuk om te leren. Nadat ik het werkje afgehecht had, moest als laatst de manchet nog omgeslagen worden.
+
+
+Vervolgens had ik de tweede want gemaakt, die is te zien in de timelapse :)
 
 ### Timelapse
 <div style="text-align: center;">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/YwB3Jyeqo20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-## Stap 3: Schoenen haken
+## Stap 3: De behuizing
+
+Voor de behuizing wilde ik eerst weer een nieuwe tekening maken
 
 ## Stap 4: Wat alvast geregeld is voor FLOOR
 
