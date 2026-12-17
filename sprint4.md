@@ -34,7 +34,7 @@ Ik had eerst het haakpatroon volledig gevolgd, maar ik vond dat er te veel grote
 
 ### Timelapse
 <div style="text-align: center;">
-  <iframe width="560" height="315" src="https://youtu.be/m8DvgAjNSPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://youtu.be/embed/m8DvgAjNSPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 Mijn handen zijn vaak buiten beeld, want het is vrij lastig om te filmen. Maar ik dacht dat het alsnog wel leuk zou zijn om het hele process te zien.
@@ -45,7 +45,7 @@ Mijn handen zijn vaak buiten beeld, want het is vrij lastig om te filmen. Maar i
 
 ### Timelapse
 <div style="text-align: center;">
-  <iframe width="560" height="315" src="https://youtu.be/YwB3Jyeqo20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://youtu.be/embed/YwB3Jyeqo20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Stap 3: Schoenen haken
