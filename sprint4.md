@@ -11,3 +11,9 @@
 _17/12/2026_
 
 ## Stap 1: Haken
+
+## Eindresultaat & wat ik heb geleerd
+
+## Wat moet er nog af voor FLOOR
+
+## Feedback
