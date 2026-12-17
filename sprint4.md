@@ -7,4 +7,7 @@
 </nav>
 <br><br>
 
-:)
+# Sprint 4
+_17/12/2026_
+
+## Stap 1: Haken
